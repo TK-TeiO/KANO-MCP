@@ -1,0 +1,2 @@
+* text=auto eol=lf
+workflows/*.json text eol=lf
