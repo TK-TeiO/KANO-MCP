@@ -1,5 +1,7 @@
 # KANO-MCP
 
+**简体中文** · [English](README.en.md)
+
 让 AI 通过 [Kano](https://github.com/syncshio/kano) 桌面端的[官方插件 SDK](https://github.com/syncshio/kano-plugin-sdk/blob/main/docs/plugin-api.md) 查询本机状态、打开页面、管理已登记的应用。这个项目由社区开发，适用于 Windows 本地工作区。
 
 可以直接问 AI「Kano 里有哪些应用？只列名称和状态」，或者「帮我打开这个应用的设置页，保持应用原来的运行状态」。
