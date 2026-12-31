@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 1,
+  "id": "kano-mcp-bridge",
+  "name": "KANO MCP Bridge",
+  "version": "0.1.0",
+  "description": "在本机通过 Kano SDK 查询应用、下载、硬件与模型，按授权控制应用。",
+  "runtime": {
+    "entry": "dist/entry.js"
+  },
+  "permissions": {
+    "fs": [
+      "read",
+      "write"
+    ],
+    "systemMetrics": true
+  },
+  "engines": {
+    "kano": "^1.2.0",
+    "pluginSdk": "^1.4.0"
+  },
+  "keywords": [
+    "kano-plugin",
+    "mcp"
+  ]
+}
